@@ -1,0 +1,47 @@
+name: Report a bug
+description: Something does not work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public. Never paste your master password, vault contents or tokens.**
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+  - type: input
+    id: version
+    attributes:
+      label: PrivKit version
+      description: In the app, open Settings, then About.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows
+        - macOS
+        - iPhone
+        - iPad
+        - Android
+        - Edge / Chrome extension
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostic-log
+    attributes:
+      label: Diagnostic log (optional)
+      description: "Settings, About, Diagnostics, Copy. Check it first: it contains no passwords, but you decide what to share."

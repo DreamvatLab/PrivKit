@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help and questions
+    url: https://privkit.dreamvat.com/support/
+    about: Questions and account help are answered on the support page.
+  - name: Report a security problem
+    url: https://github.com/DreamvatLab/PrivKit/security/advisories/new
+    about: Please report security problems privately.
