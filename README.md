@@ -29,6 +29,3 @@ Get the latest installer from the [Releases](../../releases/latest) page or from
 - **Security problem?** Please do not open a public issue. See [SECURITY.md](SECURITY.md).
 
 PrivKit is provided by Dreamvat. [Privacy Policy](https://privkit.dreamvat.com/privacy/) · [Terms of Use](https://privkit.dreamvat.com/terms/)
-
----
-**中文**:PrivKit 是端到端加密的密码管理器,保险库只在你自己的设备上,没有账号、没有统计、没有广告。下载见 [官网](https://privkit.dreamvat.com/download/) 或 Releases;反馈请在此提 issue(公开,请勿贴主密码和库内容),求助见 [支持页](https://privkit.dreamvat.com/support/)。
