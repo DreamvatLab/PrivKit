@@ -6,10 +6,12 @@ Your vault is encrypted on your own device. No account. No tracking. Only your m
 [Download for Windows](https://privkit.dreamvat.com/download/) · [Download for macOS](https://privkit.dreamvat.com/download/) · [Website](https://privkit.dreamvat.com) · [Support](https://privkit.dreamvat.com/support/)
 
 <p align="center">
-  <img src="assets/home.png" width="23%" alt="Folders" />
-  <img src="assets/list.png" width="23%" alt="Logins" />
-  <img src="assets/detail.png" width="23%" alt="An item with a 2FA code" />
-  <img src="assets/favorites.png" width="23%" alt="Favorites" />
+  <img src="assets/phone-folders.png" width="24%" alt="Folders on iPhone" />
+  <img src="assets/phone-login-2fa.png" width="24%" alt="A login with a 2FA code on iPhone" />
+</p>
+<p align="center">
+  <img src="assets/desktop-list-detail.png" width="48%" alt="Folders, items and an item with a 2FA code on desktop" />
+  <img src="assets/desktop-favorites.png" width="48%" alt="Favorites on desktop" />
 </p>
 <p align="center"><sub>Screenshots use sample data.</sub></p>
 
